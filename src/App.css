@@ -1,0 +1,198 @@
+body {
+  margin: 0;
+  background: #0a0a0a;
+  color: #ffffff;
+  font-family: Arial, sans-serif;
+}
+
+.splash {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  height: 100dvh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #000000;
+  opacity: 1;
+  transition: opacity 0.8s ease;
+}
+
+.splash-fade {
+  opacity: 0;
+}
+
+.splash .electric-logo {
+  width: 100%;
+  height: 100%;
+}
+
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 16px;
+  text-align: center;
+}
+.hero-logo {
+  border: none;
+  max-width: none;
+}
+ 
+
+  .hero-image {
+  width: 100%;
+  max-width: 900px;
+  border-radius: 12px;
+}
+
+
+.hero p {
+  color: #9a9a9a;
+}
+
+.buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 24px; 
+}
+
+.buttons button {
+  padding: 12px 24px;
+  background: #1a1a1a;
+  color: #ffffff;
+  border: 1px solid #444444;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: "Google Sans", sans-serif;
+}
+
+.buttons button:hover {
+  background: #ffffff;
+  color: #000000;
+}
+.buttons a {
+  text-decoration: none;
+}
+.expand-image {
+  max-width: none;
+}
+
+.hero-logo {
+  max-width: none;
+  height: auto;
+}
+.buttons button,
+.page-button {
+  position: relative;
+  overflow: hidden;
+  padding: 14px 32px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  cursor: pointer;
+  text-decoration: none;
+  backdrop-filter: blur(6px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+}
+
+.buttons button::before,
+.page-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+  transition: left 0.6s ease;
+}
+
+.buttons button:hover,
+.page-button:hover {
+  transform: translateY(-4px) scale(1.04);
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #ffffff;
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.18), 0 0 18px rgba(255, 255, 255, 0.25);
+}
+
+.buttons button:hover::before,
+.page-button:hover::before {
+  left: 100%;
+}
+
+.buttons button:active,
+.page-button:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+.buttons {
+  gap: 20px;
+}
+@keyframes buttonRise {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.buttons button {
+  animation: buttonRise 0.7s ease both;
+}
+
+.buttons a:nth-child(2) button {
+  animation-delay: 0.15s;
+}
+
+.buttons a:nth-child(3) button {
+  animation-delay: 0.3s;
+}
+.hero {
+  padding: 24px 16px 48px;
+}
+
+.buttons {
+  width: 100%;
+}
+
+@media (max-width: 600px) {
+  .buttons {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .buttons a,
+  .buttons button {
+    width: 100%;
+  }
+}
+
+@media (hover: none) {
+  .buttons button:hover,
+  .page-button:hover {
+    transform: none;
+  }
+}
+.like-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 24px;
+}

@@ -1,0 +1,17 @@
+.pressure {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 24px 0 8px;
+  font-family: "Google Sans", sans-serif;
+  font-size: clamp(1.2rem, 3vw, 2.2rem);
+  line-height: 1.1;
+  color: burlywood;
+  user-select: none;
+}
+
+.pressure-char {
+  display: inline-block;
+  font-variation-settings: 'wght' 200, 'wdth' 60, 'slnt' 0;
+  transition: font-variation-settings 0.08s linear;
+}
